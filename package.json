@@ -1,0 +1,19 @@
+{
+  "name": "autoworkbench",
+  "module": "src/index.tsx",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.7"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.1.69",
+    "@opentui/react": "^0.1.69",
+    "prettier": "^3.7.4",
+    "react": "^19.2.3"
+  }
+}
